@@ -1,0 +1,11 @@
+{
+  "name": "urban-sport-supply",
+  "version": "1.0.0",
+  "description": "Tienda deportiva con Vue 3, Express y Bootstrap para INF 122",
+  "main": "server.js",
+  "scripts": { "start": "node server.js", "dev": "node --watch server.js" },
+  "keywords": ["vue", "express", "bootstrap", "ecommerce", "inf122"],
+  "author": "Didier Chavez",
+  "license": "MIT",
+  "dependencies": { "express": "^4.21.2" }
+}
